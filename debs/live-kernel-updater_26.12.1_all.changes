@@ -1,0 +1,78 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Sun, 27 Dec 2026 17:49:34 -0500
+Binary: live-kernel-updater
+Source: live-kernel-updater
+Architecture: all source
+Version: 26.12.1
+Distribution: mx
+Urgency: medium
+Maintainer: anticapitalista <antiX@operamail.com>
+Changed-By: fehlix <fehlix@mxlinux.org>
+Description: 
+ live-kernel-updater - This is a command line program that updates the kernel on a antiX
+Changes:
+ live-kernel-updater (26.12.1) mx; urgency=medium
+ .
+   * Robust update of the live-usb: the new kernel and initrd are written,
+     flushed to the device and verified first, and only then put in place.
+     This protects the live-usb if the power fails or it is unplugged
+   * Check the free space before anything is changed, with a clear message
+     about the needed and the available space
+   * Support encrypted live-usbs with little free space on the boot partition:
+     kernel and initrd are updated one after the other
+   * Copy cryptsetup into the initrd of every encrypted live-usb
+   * Verify that the new initrd is complete before it is installed
+   * "Done" now means: everything is safely stored on the device
+   * Secure Boot: signed kernels are marked in the kernel lists.  With Secure
+     Boot on, the newest signed kernel is the default, and an unsigned kernel
+     is installed only after an extra confirmation
+   * Clear titles in the kernel list: shows if a kernel is replaced or added,
+     and which slot is used
+   * Recommend "Add new kernel" before the only kernel on the live system is
+     replaced, if there is enough free space
+   * Show an overview of all kernels on the live system after each operation
+   * Everything is unmounted before "Perform another operation?" is asked, so
+     the system can be restarted right away
+   * "Found one new kernel" is shown only for kernels that are really new on
+     the live system
+   * --device=DIR: message and man page now explain that any directory can be
+     used, for example an extracted ISO
+   * Shared initrd mode (antiX): robust update of the boot files.  The new
+     kernel and initrd are written and verified first, and the previous ones
+     are kept as .kold/.iold backups for rollback
+   * Man page: new sections "Safe writing and free space" and "Secure Boot"
+Checksums-Sha1: 
+ e2ac8bdd68e6f97683211ed36076782db2f2c8c2 1540 live-kernel-updater_26.12.1.dsc
+ acfe123391b942f8ff8985b2934832a2ed86c417 52408 live-kernel-updater_26.12.1.tar.xz
+ 63203dcedc07d55f95944f50f9c1bce0db6dca80 41760 live-kernel-updater_26.12.1_all.deb
+ b2ce1247668b6ecb5f2d3474ab5592bf6f84a04b 5746 live-kernel-updater_26.12.1_amd64.buildinfo
+Checksums-Sha256: 
+ 3a552d7cccdefe7940b213a7fd41d7ae8e49d29372162815b8d20bffd595d634 1540 live-kernel-updater_26.12.1.dsc
+ 809ddcda894c5d3929064263f5619e7d6f9b919555a505ab7a7ddf488f606309 52408 live-kernel-updater_26.12.1.tar.xz
+ 2177f1ae832e3b19d96a6d67f8cd58e5c470e2db27dd14946321d992c368bad0 41760 live-kernel-updater_26.12.1_all.deb
+ 00b6549e0dd3da1336f0638bac4441ec783eb69071e93a5c5dd80a28ed716e21 5746 live-kernel-updater_26.12.1_amd64.buildinfo
+Files: 
+ d178b17a4326e06b82db603927eb42d4 1540 system required live-kernel-updater_26.12.1.dsc
+ 4f755ce72fc93f39e3b6a0f16d474ddb 52408 system required live-kernel-updater_26.12.1.tar.xz
+ 7d45c8a02c232d544d8d78f92ebd52a5 41760 system required live-kernel-updater_26.12.1_all.deb
+ 94cd77065ac92f69a5920af8e03329ce 5746 system required live-kernel-updater_26.12.1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEgRnC8/wKXRM2S0xLL1ePG6ydm+kFAmsxqj0ACgkQL1ePG6yd
+m+kRVA//QiL88SaWHFZYBxiM1O6MJSYxFyuWUwYXWMdRBnpbYhJa6gn5e4FamSDd
+5hWS4mar64TB8wNzxzqIwRNgp42n1wcLHn1zUr5pBLq2PyNMyDre1dvzCFd+RvlX
++eMgwEVGJFN/yAia7/I3YcULLkI/TLCPl1D/wpKvPrVPEeqWzh7A8Uk+80klCwa0
+ugOGnUzhASWuUagneUwQ1oz/ZUhL06qE/VC+l/AgE30b+eBZqbsQcFlQGjqMDzwC
+Nmb2vArSej7TaPJKLvppx7W2kSlVeD3aGKqNOBmon712pF9/NbIFr3OZoOzlP9tL
+nDYiu9hpkIbqyvSVPKcIq8RDqTmdq/XCQqGSrWoYhqXSXG1FFDvtL3fxlQTcMaZD
+UgUsUQU9dBQdHssgSCMcqQchWJtFrGQW3UaTZgaeZ90FE7fj4psveDHrQ/R1+YF+
+cB7Ah93qCBs6mf+FM3ovWkBaBb6o42dUmGjBydUvnTh80hq+Ls4z/tIIkFKFRbUO
+QKsrqJ9Nmu+twMili7gY+J8LNhjBwos07aFmON5+k1oXUyTByuFesk9QBfiKA8E3
+cLuiV48NFhefmSGHOvuqjMHK2UZhUI/BHvRTvajR8OZ0lCj+cVy/DzKDpM8qbvGt
+ojpipwdA/Z1qAAvNFicbV4Ppgv00eCAXb+lKbnnC/egouzHldy0=
+=I99w
+-----END PGP SIGNATURE-----
