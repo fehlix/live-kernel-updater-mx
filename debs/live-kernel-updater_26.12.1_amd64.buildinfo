@@ -7,14 +7,14 @@ Binary: live-kernel-updater
 Architecture: all
 Version: 26.12.1
 Checksums-Md5:
- 7d45c8a02c232d544d8d78f92ebd52a5 41760 live-kernel-updater_26.12.1_all.deb
+ bff4edfc177f8ca5b10c13d3026f39d8 42204 live-kernel-updater_26.12.1_all.deb
 Checksums-Sha1:
- 63203dcedc07d55f95944f50f9c1bce0db6dca80 41760 live-kernel-updater_26.12.1_all.deb
+ 6d46babb02f571429a104dfd789b7794aea6a6b3 42204 live-kernel-updater_26.12.1_all.deb
 Checksums-Sha256:
- 2177f1ae832e3b19d96a6d67f8cd58e5c470e2db27dd14946321d992c368bad0 41760 live-kernel-updater_26.12.1_all.deb
+ 5e0c9acdf2b982a4e70598f0ded637382f0188bd86f9ee70594e34c03fbf1d2b 42204 live-kernel-updater_26.12.1_all.deb
 Build-Origin: Debian
 Build-Architecture: amd64
-Build-Date: Mon, 28 Dec 2026 00:15:54 +0000
+Build-Date: Fri, 01 Jan 2027 12:02:03 +0000
 Build-Path: /build/reproducible-path/live-kernel-updater-26.12.1
 Installed-Build-Depends:
  autoconf (= 2.72-3.1),
@@ -139,7 +139,7 @@ Installed-Build-Depends:
  libuuid1 (= 2.41.5-0+deb13u1),
  libxml2 (= 2.12.7+dfsg+really2.9.14-2.1+deb13u3),
  libzstd1 (= 1.5.7+dfsg-1+deb13u1),
- linux-libc-dev (= 6.12.122-1),
+ linux-libc-dev (= 6.12.124-1),
  m4 (= 1.4.19-8),
  make (= 4.4.1-2),
  man-db (= 2.13.1-1),
@@ -165,21 +165,21 @@ Environment:
  LANG="C.UTF-8"
  LC_COLLATE="C.UTF-8"
  LC_CTYPE="C.UTF-8"
- SOURCE_DATE_EPOCH="1798411774"
+ SOURCE_DATE_EPOCH="1798801226"
 
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEgRnC8/wKXRM2S0xLL1ePG6ydm+kFAmsxqjwACgkQL1ePG6yd
-m+k1TA/9FO79lKxBVCskwnyK2lfM9znalljWdErQ85XjTlXfKGx7jSAwbrjKWYZA
-7vZcX/2U7MFHoM9JuksYlzTfSkS6dSA4aMPnVlZL447nBmSxpXoVXGofJQmwPwAr
-IGTvD2DIEN8gQJUFlSB/ZNsCittf/AuZy0vhe3R9XxBdzJLQKORhdK0QrHo8RdfA
-zcnv+RCcaVvYAiscReYXc4DIkzgbksjf4nxgxJ3ThwxbBtYpv2DXTP74BxJ9ch/h
-o248SdB/tMwqPlZ4CbTn7879nOqVdAGSRnmZ9aIbJGzEiMbBC7/6VHxHnH9StRmv
-/qy9aaU71Am1O89IkLWz+FowJzXGD6QCOuCpwN6qodo9cOBQubmQ4ffj9vBophwH
-JnwO1+W8xOGcjMN84rA+pH39/8bf65o2Ckiie3lY/Jehsgd/eBPIFShBngcAqAq7
-NvXaNH0efCr1gESmAI3hOIkSrmbtBSnRf3Ug+bFnjOtnlG5Z9rXlIoJT7fh2U4/I
-7dMmFVaqMD/HMrFIEUAfRCYqpt7UvzX8gq6LWhDhEWRo0hlNe7E66LSCfJ67MnIL
-mc2rKpeWS7yAaNk5k8NGXQR8TmiaTgCWGPJCzZDPXeBjy9WTIRj8vWibZ9zpz9KA
-SMFOoKgtsaoMJjzy/n/5XZeXdXLtgvszc7LVJxyLWil36kArbCQ=
-=TVec
+iQIzBAEBCgAdFiEEgRnC8/wKXRM2S0xLL1ePG6ydm+kFAms3lb4ACgkQL1ePG6yd
+m+kOQBAAs3w/erbTRwiPS4uf1jsT6jQzIRvtUSg9ywBosTKOuhNekUZ8wAn8w7SW
+xfq03Dz/OIpCTxu24S3lfo1HiJgBA4UmCme9rphZ3bNtyGGCfzKuMjQd1gbzHv3e
+6XWK9Wgt4ywPEtmKVD37sFWu4CCNatc16ibMMPhy7J3Xnc16NWtjWAdcg5ZvzCx1
+4oE2h08ZFHmBK6wuafF0qammVajmL7puETdlW7Van/iQcPBOXz1MEmG0qmQRFEtG
+GoR6KuywAnJQ2uL57haeusyU5/ynj85wFCmy30JvYXU4HJ0OfMMl9k+0EEfblLgc
+fkYQNlKpnKOGyRgsoQMgeoYYQWwY3YS4bw8QXwS3RgW3/I1D+kXB0aBn0KmYkKhE
++qYDaafDw/cRq8T0QO0OhHyuzwJFSY3SbHh3XmLJobSRORcPds53r1RRBvSYk1r0
+V3L+bYO7usGJuYD+0cBZnOKUU4drRI1aEXAkGfpdTedoD+xjj5SaSn6sgBS2f3v7
+enZcZPJ/mKQGCKBIhthOpZd1XdqfnSi1WvQjh13LyrsO0+0BnyvXH5wgH0BOiURZ
+dIGLSUEIQ7fCJlMHE3Z2elJ0qAjdvdk510b8gItV1GO6LcsYMXOkkkiwvB2kBsds
+dZOr/FBD/jWLN3gvwqPdKMMkQXZDWh4uxpznnYxHPhhmEKzFg5c=
+=ya83
 -----END PGP SIGNATURE-----
